@@ -1,0 +1,15 @@
+= pluralize changelog
+
+== 2026-12-22
+=== Wish-list components: status visuals, sigmoid easing, reveal expanders, smooth scroll-to, list box styles, severity meters (0.1.24)
+
+* Added `dui.status`: `CircularCheck` (right of a name; capital-height circle baseline-aligned, or x-height circle centered on the text line; green disc with dark checkmark), the `UiStatus` status system with shape-coded `StatusIcon`, `StatusLabel`, `StatusTag` (status shown by colored tag background, no icon), `LedIndicator`, `StatusLed`, `LedStatusItem`, and `LedStatusStrip`.
+* Added a smooth S-curve to `dui.anim`: `easeInOutSigmoid` (normalized logistic), `EasingCurve`, `ease`, `easeLerp`, and an optional per-animation easing on `AnimationRegistry.animateTo` (existing animations keep easeOutCubic).
+* Added `ScrollbarController.scrollToAnchor` for sigmoid smooth scrolling to an anchored section; anchored programmatic scrolls survive rebuilds.
+* Added `dui.reveal` (`RevealBody`, `revealProgress`): `Expander` and `Accordion` now animate open/close by default, growing downward while contents fade in behind a transparency gradient that slides with the bottom edge. `Accordion` headers now show a caret icon instead of `v`/`>` text. `Expander` gains optional `animate` and `animKey` parameters.
+* Added `dui.listbox`: `ListBox` with `ListBoxStyle` (`blend` legacy, `themeHardcoded`, `themeDerivedCompileTime`, `themeBlendedRuntime`), `blendOver`, and `StepFlowArrow` (centered or left-padded bold down arrow, 26px default).
+* Extended `dui.meter`: `MeterBarOptions.segmentSeverityHue` colors segments by position (green left to red right), and `MeterSegmentFillMode.roundedIntensity` fills whole segments with rounded intensity; defaults are unchanged (`partialSegments`, single tone).
+
+=== Initial local version (0.1.0)
+
+* Added `pluralForm`, `pluralWord`, `pluralize` (with `PluralOptions` for thousands grouping, a zero word, and word-only output) and `joinStatus`.

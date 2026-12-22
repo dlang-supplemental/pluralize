@@ -1,0 +1,12 @@
+name "pluralize"
+description "Small English pluralization helpers for UI text: \"1 condition\" vs \"2 conditions\""
+homepage "https://github.com/dlang-supplemental/pluralize"
+authors "amdphreak"
+copyright "Copyright © 2026, dlang-supplemental contributors"
+license "BSL-1.0"
+version "0.1.0"
+
+targetType "library"
+targetName "pluralize"
+importPaths "source"
+sourcePaths "source"

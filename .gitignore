@@ -1,0 +1,13 @@
+*
+!LICENSE
+!README.md
+!CHANGELOG.adoc
+!AGENTS.md
+!dub.sdl
+!source/
+!source/**
+!changelog-details/
+!changelog-details/**
+!.gitignore
+!/.editorconfig
+!/.gitattributes
